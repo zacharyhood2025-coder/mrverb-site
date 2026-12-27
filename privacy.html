@@ -3,55 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mr Verb privacy policy</title>
+<title>Privacy policy · Mr Verb</title>
+<meta name="description" content="Mr Verb privacy policy: no account, only your video's audio is sent to separate voice from music and then deleted, no ads and no tracking.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 <span class="mark"></span>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated 24 December 2026</p>
+<p class="muted">Last updated 26 December 2026</p>
 
-<p>Mr Verb is an iPhone app that makes the singing in your videos sound better. This page explains what leaves your phone, why, and what you can do about it.</p>
+<p>Mr Verb is an iPhone app that makes the singing in your videos sound better. This page explains what leaves your phone, why, who handles it, how long it's kept and what you can do about it.</p>
 
 <h2>Your videos stay on your phone</h2>
-<p>The picture never leaves your device. Your projects, settings and exported videos are stored only on your phone, and deleting a project in the app deletes them.</p>
+<p>The picture never leaves your device. Your projects, settings and saved videos are stored only on your phone, and deleting a project in the app deletes them.</p>
+
+<h2>No account</h2>
+<p>You don't sign up. The app signs in anonymously with a random ID so the free limits and your subscription work. It isn't linked to your name, email, contacts or Apple ID.</p>
 
 <h2>The audio we send, and why</h2>
-<p>To separate your voice from the music, Mr Verb sends only the sound of the video you pick to our server, which passes it to our processing partner, Music.ai. The separated voice and music come back to your phone. As soon as processing finishes, whether it worked or not, the audio is deleted from our storage. We keep a short record of each job (its length, when it ran and whether it worked) so we can apply daily limits and fix problems.</p>
+<p>To separate your voice from the music, Mr Verb uploads only the sound of the video you pick to our server (Supabase), which passes it to our processing partner, Music.ai. The separated voice and music come back to your phone. As soon as processing finishes, whether it worked or not, the uploaded audio is deleted. Anything left behind (for example if the app closed mid-upload) is deleted automatically within about a day. We don't use your recordings to train anything.</p>
 
-<h2>No sign-up</h2>
-<p>You don't create an account. The app gives your install a random ID so the daily limits and your subscription work. It isn't linked to your name, email or contacts.</p>
+<h2>Job records</h2>
+<p>For each separation we keep a short record: the random ID, how long the audio was, when it ran, whether it worked, whether you were subscribed, and the network (IP) address it came from. We use these to apply the limits on free use, to stop abuse and to fix problems. We keep these records until you ask us to delete them. A separate log of start requests (random ID and IP address) is kept for one hour only.</p>
+
+<h2>Lyrics</h2>
+<p>Automatic lyrics are worked out on your phone. The first time you use them, the app downloads a speech model once from Hugging Face. No audio is sent anywhere for lyrics.</p>
 
 <h2>Usage statistics</h2>
-<p>We use PostHog to count how the app is used, for example how many people open it, pick an effect, export a video or subscribe, along with basic device details like the iOS version. This helps us find where the app is confusing. It's tied to the random ID above, never to your identity, and it isn't used for advertising or shared with advertisers.</p>
+<p>We use PostHog to count how the app is used, for example how many people open it, pick a sound, save a video or subscribe, along with basic device details like the iOS version and app version. This helps us find where the app is confusing. It's tied to the random ID above, never to your identity, and it isn't used for advertising or shared with advertisers.</p>
+
+<h2>Suggest an idea</h2>
+<p>If you use "Suggest an idea" in Settings, the text you type is sent to PostHog together with the app version and the random ID. We don't ask for your name, so please don't include personal details you don't want us to have.</p>
 
 <h2>Subscriptions</h2>
-<p>Payments are handled by Apple. We never see your payment details. We use RevenueCat to know whether your install has an active subscription.</p>
+<p>Payments are handled by Apple. We never see your payment details. RevenueCat tells us whether your random ID has an active Mr Verb Pro subscription, and we store that status (active or not, which plan, when it ends) on our server to unlock Pro.</p>
 
 <h2>What we don't do</h2>
 <ul>
-<li>We don't sell your data.</li>
+<li>No ads, and no tracking for ads.</li>
+<li>We don't sell or share your data with advertisers or data brokers.</li>
 <li>We don't track you across other apps or websites.</li>
-<li>We don't use your recordings to train anything.</li>
+<li>We don't add a watermark to your videos.</li>
 </ul>
 
 <h2>Who processes data for us</h2>
 <ul>
-<li>Supabase: our server and storage (United States).</li>
-<li>Music.ai: separating the voice from the music.</li>
-<li>PostHog: usage statistics (United States).</li>
-<li>RevenueCat and Apple: subscriptions.</li>
+<li>Supabase: our server, database and temporary audio storage (United States).</li>
+<li>Music.ai: separating the voice from the music (receives the audio only).</li>
+<li>PostHog: usage statistics and suggestions (United States).</li>
+<li>RevenueCat: subscription status.</li>
+<li>Apple: App Store payments and subscriptions.</li>
+<li>Hugging Face: hosts the lyrics speech model the app downloads (it sees an ordinary download request, no audio).</li>
 </ul>
 
 <h2>Children</h2>
-<p>Mr Verb isn't directed at children under 13, and we don't knowingly collect their information.</p>
+<p>Mr Verb isn't directed at children under 13, and we don't knowingly collect their information. If you think a child has used the app and want their records deleted, email us.</p>
 
-<h2>Your choices</h2>
-<p>To have the job records and usage statistics for your install deleted, email us from the address below with the app's install ID if you can, and we'll delete them. Deleting the app removes everything stored on your phone.</p>
+<h2>Deleting your data</h2>
+<p>Email <a href="mailto:mrverbapp@icloud.com">mrverbapp@icloud.com</a> and tell us roughly when you used the app, and we'll find and delete your job records and usage statistics. Deleting the app removes everything stored on your phone. To stop a subscription, cancel it in your iPhone's Settings.</p>
+
+<h2>Changes</h2>
+<p>If we change how Mr Verb uses data, we'll update this page and the date at the top.</p>
 
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:mrverbapp@icloud.com">mrverbapp@icloud.com</a></p>
+
+<p class="muted"><a href="index.html">Support</a> · <a href="terms.html">Terms of use</a></p>
 </main>
 </body>
 </html>
