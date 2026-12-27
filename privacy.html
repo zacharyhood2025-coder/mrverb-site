@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Mr Verb</title>
-<meta name="description" content="Mr Verb privacy policy: no account, only your video's audio is sent to separate voice from music and then deleted, no ads in the app, and Meta ad measurement you can turn off.">
+<meta name="description" content="Mr Verb privacy policy: no account, only your video's audio is sent to separate voice from music and then deleted, no ads in the app, and Meta ad measurement that you can limit.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 <span class="mark"></span>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated 26 December 2026</p>
+<p class="muted">Last updated 27 December 2026</p>
 
 <p>Mr Verb is an iPhone app that makes the singing in your videos sound better. This page explains what leaves your phone, why, who handles it, how long it's kept and what you can do about it.</p>
 
@@ -39,15 +39,15 @@
 <h2>Measuring our Facebook and Instagram ads (Meta)</h2>
 <p>We advertise Mr Verb on Facebook and Instagram. To see which of those ads bring people to the app, Mr Verb includes Meta's app SDK. It sends Meta:</p>
 <ul>
-<li>that the app was installed and opened, with basic device details (model, iOS version, app version) and an anonymous ID Meta makes for this install;</li>
-<li>your iPhone's advertising identifier (IDFA), only if you tap Allow when the app asks "Allow tracking?";</li>
-<li>through RevenueCat, when a free trial starts or a subscription is bought or renews (not your payment details).</li>
+<li>that the app was installed and opened, with basic device details (model, iOS version, app version), the network (IP) address it connects from, and an anonymous ID Meta makes for this install;</li>
+<li>your iPhone's advertising identifier (IDFA), only if you tap Allow when the app asks "Allow tracking?".</li>
 </ul>
+<p>The app itself doesn't report purchases to Meta. Only if you tap Allow, RevenueCat (our subscription service) tells Meta when a free trial starts or a subscription is bought or renews, with the price, Meta's anonymous ID for this install, your advertising identifier and your network address, so Meta can tell which ad it came from. It never sends your payment details. If you don't tap Allow, RevenueCat doesn't send Meta anything about your trial or subscription.</p>
 <p>We use this only to measure and improve our ads. We don't sell your data, and Mr Verb shows no ads in the app. Meta handles this data under its own <a href="https://www.facebook.com/privacy/policy/">privacy policy</a>.</p>
-<p>To turn it off: tap Ask App Not to Track when the app asks, or later go to your iPhone's Settings → Privacy &amp; Security → Tracking and switch Mr Verb off. Nothing in the app changes either way.</p>
+<p>To limit it: tap Ask App Not to Track when the app asks, or later go to your iPhone's Settings → Privacy &amp; Security → Tracking and switch Mr Verb off. Then your advertising identifier isn't shared and RevenueCat sends Meta nothing about trials or subscriptions. Meta's SDK may still count installs and app opens without it, as described above. Nothing in the app changes either way.</p>
 
 <h2>Subscriptions</h2>
-<p>Payments are handled by Apple. We never see your payment details. RevenueCat tells us whether your random ID has an active Mr Verb Pro subscription, and we store that status (active or not, which plan, when it ends) on our server to unlock Pro. RevenueCat also tells Meta when a trial or subscription starts, as described above.</p>
+<p>Payments are handled by Apple. We never see your payment details. RevenueCat tells us whether your random ID has an active Mr Verb Pro subscription, and we store that status (active or not, which plan, when it ends) on our server to unlock Pro. If you allowed tracking, RevenueCat also tells Meta when a trial or subscription starts or renews, as described above.</p>
 
 <h2>What we don't do</h2>
 <ul>
@@ -62,7 +62,7 @@
 <li>Supabase: our server, database and temporary audio storage (United States).</li>
 <li>Music.ai: separating the voice from the music (receives the audio only).</li>
 <li>PostHog: usage statistics and suggestions (United States).</li>
-<li>RevenueCat: subscription status, and telling Meta when a trial or subscription starts.</li>
+<li>RevenueCat: subscription status, and, only if you allowed tracking, telling Meta when a trial or subscription starts or renews.</li>
 <li>Meta (Facebook and Instagram): measuring our ads.</li>
 <li>Apple: App Store payments and subscriptions.</li>
 <li>Hugging Face: hosts the lyrics speech model the app downloads (it sees an ordinary download request, no audio).</li>
