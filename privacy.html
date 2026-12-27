@@ -31,7 +31,7 @@
 <p>Automatic lyrics are worked out on your phone. The first time you use them, the app downloads a speech model once from Hugging Face. No audio is sent anywhere for lyrics.</p>
 
 <h2>Usage statistics</h2>
-<p>We use PostHog to count how the app is used, for example how many people open it, pick a sound, save a video or subscribe, along with basic device details like the iOS version and app version. This helps us find where the app is confusing. It's tied to the random ID above, never to your identity, and it isn't used for advertising or shared with advertisers.</p>
+<p>We use PostHog to count how the app is used, for example how many people open it, pick a sound, save a video or subscribe, along with basic device details like the iOS version and app version. This helps us find where the app is confusing. It's tied to the random ID above, never to your identity, and it isn't used for advertising or shared with advertisers. PostHog's location lookup from your network address is switched off, so it doesn't record where you are.</p>
 
 <h2>Suggest an idea</h2>
 <p>If you use "Suggest an idea" in Settings, the text you type is sent to PostHog together with the app version and the random ID. We don't ask for your name, so please don't include personal details you don't want us to have.</p>
@@ -39,7 +39,7 @@
 <h2>Measuring our Facebook and Instagram ads (Meta)</h2>
 <p>We advertise Mr Verb on Facebook and Instagram. To see which of those ads bring people to the app, Mr Verb includes Meta's app SDK. It sends Meta:</p>
 <ul>
-<li>that the app was installed and opened, with basic device details (model, iOS version, app version), the network (IP) address it connects from, and an anonymous ID Meta makes for this install;</li>
+<li>that the app was installed and opened, with basic device details (model, iOS version, app version), the network (IP) address it connects from (which Meta may use to estimate a rough location), and an anonymous ID Meta makes for this install;</li>
 <li>your iPhone's advertising identifier (IDFA), only if you tap Allow when the app asks "Allow tracking?".</li>
 </ul>
 <p>The app itself doesn't report purchases to Meta. Only if you tap Allow, RevenueCat (our subscription service) tells Meta when a free trial starts or a subscription is bought or renews, with the price, Meta's anonymous ID for this install, your advertising identifier and your network address, so Meta can tell which ad it came from. It never sends your payment details. If you don't tap Allow, RevenueCat doesn't send Meta anything about your trial or subscription.</p>
